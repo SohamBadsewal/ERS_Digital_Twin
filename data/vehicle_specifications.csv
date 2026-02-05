@@ -1,0 +1,11 @@
+vehicle_id,vehicle_type,battery_capacity,battery_percent,max_charging_power,model_name,color,length_m,width_m,height_m,weight_kg,efficiency_kwh_per_100km
+v2_1,2_wheeler,5.0,30.0,3.0,Scooter_Pro,Blue,1.8,0.7,1.1,120,2.5
+v2_2,2_wheeler,4.5,45.0,2.5,Electric_Bike_X,Red,1.7,0.65,1.0,100,2.0
+v2_3,2_wheeler,6.0,20.0,3.5,Moto_Electric,Green,1.9,0.75,1.2,140,3.0
+v3_1,3_wheeler,15.0,45.0,15.0,Auto_Rickshaw_Plus,Yellow,2.5,1.2,1.8,350,8.0
+v3_2,3_wheeler,18.0,35.0,18.0,Tri_Wheeler_Elite,Orange,2.6,1.3,1.9,380,9.0
+v4_1,4_wheeler,50.0,25.0,50.0,Sedan_EV_2024,Silver,4.5,1.8,1.5,1800,15.0
+v4_2,4_wheeler,75.0,60.0,75.0,SUV_Electric_Pro,Black,4.8,2.0,1.7,2200,20.0
+v4_3,4_wheeler,60.0,40.0,60.0,Hatchback_EV,White,4.2,1.75,1.5,1600,14.0
+v4_4,4_wheeler,100.0,15.0,100.0,Luxury_EV_Premium,Gold,5.0,2.1,1.6,2500,22.0
+v4_5,4_wheeler,45.0,70.0,45.0,Compact_EV,Blue,4.0,1.7,1.4,1500,13.0

@@ -1,0 +1,3 @@
+segment_id,road_name,segment_length_m,grid_power_capacity_kw,current_load_kw,segment_type,position_x,position_y,position_z,lanes,status
+seg_001,ERS_Road_Start,100,150,0,Conductive_Rail,0,0,0,3,Active
+seg_002,ERS_Road_End,100,150,0,Conductive_Rail,0,100,0,3,Active
